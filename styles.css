@@ -19,7 +19,7 @@
   --lilac: #c7aed3;      /* accent on dark */
   --leather: #a5642f;    /* used once: the payment result */
 
-  --display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --display: "Big Shoulders Display", "Arial Narrow", ui-sans-serif, system-ui, sans-serif;
   --body: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -52,8 +52,8 @@ q { quotes: "\201C" "\201D"; }
 .wrap { width: 100%; max-width: 84rem; margin-inline: auto; padding-inline: var(--gutter); }
 
 .h2 {
-  font: 700 clamp(2.25rem, 5.2vw, 4.25rem)/0.98 var(--display);
-  letter-spacing: -0.035em; color: var(--ink); text-wrap: balance;
+  font: 800 clamp(2.875rem, 6.6vw, 5.75rem)/0.9 var(--display);
+  letter-spacing: 0; color: var(--ink); text-wrap: balance;
 }
 
 /* ---------- Buttons & links ---------- */
@@ -88,7 +88,7 @@ q { quotes: "\201C" "\201D"; }
 .header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
 
 .wordmark { display: flex; align-items: baseline; gap: 0.5rem; text-decoration: none; color: var(--ink); }
-.wordmark-name { font: 800 1.5rem/1 var(--display); letter-spacing: -0.04em; }
+.wordmark-name { font: 900 1.875rem/1 var(--display); letter-spacing: 0.005em; }
 .wordmark-sub { font-size: 0.875rem; color: var(--muted); }
 .wordmark:hover { color: var(--ink); }
 
@@ -113,7 +113,7 @@ q { quotes: "\201C" "\201D"; }
   }
   .nav.is-open { opacity: 1; visibility: visible; transition-delay: 0s; }
   .nav ul { flex-direction: column; gap: 0; margin-bottom: 2rem; }
-  .nav ul a { display: block; padding: 0.75rem 0; font: 700 2.25rem/1.1 var(--display); letter-spacing: -0.03em; color: var(--ink); border-bottom: 1px solid var(--rule); }
+  .nav ul a { display: block; padding: 0.75rem 0; font: 800 2.75rem/1.05 var(--display); letter-spacing: 0; color: var(--ink); border-bottom: 1px solid var(--rule); }
   .nav-phone { font-size: 1.125rem; padding: 0.5rem 0 1rem; }
   .nav .btn { min-height: 3.25rem; }
 }
@@ -137,8 +137,8 @@ q { quotes: "\201C" "\201D"; }
 .hero-id { margin-top: 2.5rem; font-size: 0.8125rem; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
 .hero-copy { position: relative; margin-top: -8rem; padding-bottom: 3.5rem; }
 .hero-title {
-  font: 800 clamp(3rem, 7.2vw, 7rem)/0.9 var(--display);
-  letter-spacing: -0.045em; color: var(--ink); max-width: 9ch; margin-bottom: 1.75rem;
+  font: 900 clamp(4rem, 15vw, 9rem)/0.86 var(--display);
+  letter-spacing: -0.005em; color: var(--ink); margin-bottom: 1.75rem;
 }
 .hero-sub { font-size: 1.1875rem; line-height: 1.55; max-width: 31rem; margin-bottom: 2.5rem; color: var(--ink-2); }
 
@@ -151,8 +151,10 @@ q { quotes: "\201C" "\201D"; }
             mask-image: linear-gradient(to right, transparent 0%, #000 38%);
   }
   .hero-copy { margin-top: 0; padding-block: 5rem 6rem; }
-  .hero-title { font-size: clamp(4rem, 7vw, 7rem); }
+  .hero-title { font-size: clamp(5.5rem, 9vw, 9.5rem); }
 }
+
+.hero-title span, .address span { display: block; white-space: nowrap; }
 
 /* Header floats over the hero photo until the page scrolls */
 .site-header { background: transparent; transition: background-color 200ms var(--ease), border-color 200ms var(--ease); }
@@ -171,15 +173,15 @@ q { quotes: "\201C" "\201D"; }
   padding: 1.5rem 0; border-bottom: 1px solid var(--rule);
 }
 .ledger-count {
-  grid-row: span 2; font: 800 4rem/0.8 var(--display); letter-spacing: -0.05em; color: var(--plum);
+  grid-row: span 2; font: 900 5rem/0.8 var(--display); letter-spacing: 0; color: var(--plum);
   font-variant-numeric: tabular-nums;
 }
 .ledger-who { color: var(--muted); font-size: 0.9375rem; }
-.ledger-who strong { display: block; font: 700 1.5rem/1.2 var(--display); letter-spacing: -0.02em; color: var(--ink); }
+.ledger-who strong { display: block; font: 800 2rem/1.05 var(--display); letter-spacing: 0.005em; color: var(--ink); }
 .ledger-quote { font-size: 1.0625rem; color: var(--ink-2); }
 @media (min-width: 760px) {
   .ledger-row { grid-template-columns: 8rem minmax(0, 1fr) minmax(0, 1.3fr); gap: 2rem; padding: 2rem 0; align-items: center; }
-  .ledger-count { grid-row: auto; font-size: 6.5rem; }
+  .ledger-count { grid-row: auto; font-size: 8rem; }
   .ledger-quote { font-size: 1.25rem; }
 }
 .repeat-foot { margin-top: 2rem; max-width: 40rem; color: var(--muted); }
@@ -191,7 +193,7 @@ q { quotes: "\201C" "\201D"; }
 @media (min-width: 960px) { .loans .h2 { margin-bottom: 4rem; } }
 .finder { border-top: 2px solid var(--rule-strong); }
 .finder-row { display: grid; gap: 0.75rem; padding: 1.75rem 0; border-bottom: 1px solid var(--rule); }
-.finder-row dt { font: 500 clamp(1.375rem, 2.4vw, 1.875rem)/1.2 var(--display); letter-spacing: -0.02em; color: var(--ink); }
+.finder-row dt { font: 700 clamp(1.75rem, 3vw, 2.5rem)/1.08 var(--display); letter-spacing: 0.005em; color: var(--ink); }
 .finder-row dd { color: var(--ink-2); max-width: 30rem; }
 .finder-row dd strong { color: var(--plum); font-weight: 600; }
 @media (min-width: 860px) {
@@ -204,7 +206,7 @@ q { quotes: "\201C" "\201D"; }
 .payment .h2 { margin-bottom: 2.5rem; }
 .sentence { max-width: 68rem; }
 .sentence-main {
-  font: 500 clamp(1.75rem, 3.6vw, 3rem)/1.35 var(--display); letter-spacing: -0.025em; color: var(--ink);
+  font: 700 clamp(2.25rem, 4.8vw, 4.25rem)/1.2 var(--display); letter-spacing: 0.005em; color: var(--ink);
   margin-bottom: 1.75rem;
 }
 .inline {
@@ -236,7 +238,7 @@ q { quotes: "\201C" "\201D"; }
 @media (min-width: 700px) { .roles { grid-template-columns: repeat(2, 1fr); column-gap: 2rem; } }
 @media (min-width: 1100px) { .roles { grid-template-columns: repeat(4, 1fr); } }
 .role { padding: 1.5rem 0 2rem; border-bottom: 1px solid var(--rule); }
-.role dt { font: 700 1.375rem/1.2 var(--display); letter-spacing: -0.02em; color: var(--ink); }
+.role dt { font: 800 1.875rem/1.05 var(--display); letter-spacing: 0.005em; color: var(--ink); }
 .role-title { font-size: 0.875rem; color: var(--plum); font-weight: 600; margin: 0.25rem 0 0.75rem; }
 .role dd:last-child { font-size: 1rem; color: var(--ink-2); }
 
@@ -244,8 +246,8 @@ q { quotes: "\201C" "\201D"; }
 .visit { background: var(--plum-deep); color: rgb(245 240 232 / 0.85); padding: 5rem 0; overflow: hidden; }
 @media (min-width: 960px) { .visit { padding: 7rem 0; } }
 .visit .wrap { display: grid; gap: 2.5rem; align-items: end; }
-@media (min-width: 960px) { .visit .wrap { grid-template-columns: 1.4fr 1fr; gap: 4rem; } }
-.address { font: 800 clamp(4rem, 13vw, 11.5rem)/0.84 var(--display); letter-spacing: -0.055em; color: var(--paper); }
+@media (min-width: 960px) { .visit .wrap { grid-template-columns: 1.7fr 1fr; gap: 3rem; } }
+.address { font: 900 clamp(5rem, 22vw, 14rem)/0.9 var(--display); letter-spacing: -0.005em; color: var(--paper); }
 .visit-body p { font-size: 1.1875rem; line-height: 1.55; margin-bottom: 2rem; max-width: 28rem; }
 
 /* ---------- Quotes ---------- */
@@ -256,7 +258,7 @@ q { quotes: "\201C" "\201D"; }
 @media (min-width: 760px) { .quotes { grid-template-columns: repeat(2, 1fr); column-gap: 3rem; } }
 @media (min-width: 1100px) { .quotes { grid-template-columns: repeat(3, 1fr); } }
 .quotes li { display: flex; flex-direction: column; justify-content: space-between; gap: 1.25rem; padding: 1.75rem 0 2rem; border-bottom: 1px solid var(--rule); }
-.quotes blockquote { font: 500 1.5rem/1.25 var(--display); letter-spacing: -0.02em; color: var(--ink); }
+.quotes blockquote { font: 700 2rem/1.1 var(--display); letter-spacing: 0.005em; color: var(--ink); }
 .quotes blockquote::before { content: "\201C"; }
 .quotes blockquote::after { content: "\201D"; }
 .quotes span { font-size: 0.875rem; color: var(--muted); }
@@ -306,7 +308,7 @@ q { quotes: "\201C" "\201D"; }
 .site-footer a:hover { color: var(--lilac); }
 .footer-top { display: grid; gap: 2.5rem; padding-bottom: 3rem; border-bottom: 1px solid rgb(245 240 232 / 0.15); }
 @media (min-width: 860px) { .footer-top { grid-template-columns: 1.4fr 1fr; } }
-.footer-mark { font: 800 clamp(3rem, 8vw, 5rem)/0.9 var(--display); letter-spacing: -0.05em; color: var(--paper); margin-bottom: 1.5rem; }
+.footer-mark { font: 900 clamp(4.5rem, 12vw, 8rem)/0.85 var(--display); letter-spacing: 0; color: var(--paper); margin-bottom: 1.5rem; }
 .footer-top p { line-height: 1.7; }
 .footer-links { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem 2rem; align-content: end; }
 .footer-legal { padding-top: 2rem; font-size: 0.75rem; line-height: 1.65; color: rgb(245 240 232 / 0.5); }
