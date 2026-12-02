@@ -91,6 +91,14 @@ q { quotes: "\201C" "\201D"; }
 .wordmark-name { font: 900 1.875rem/1 var(--display); letter-spacing: 0.005em; }
 .wordmark-sub { font-size: 0.875rem; color: var(--muted); }
 .wordmark:hover { color: var(--ink); }
+/* Fairway brand lockup (required for compliance): wordmark | divider | logo */
+.lockup { display: flex; align-items: center; gap: 1rem; min-width: 0; }
+.partner-logo { height: 2.5rem; width: auto; padding-left: 1rem; border-left: 1px solid var(--rule); box-sizing: content-box; }
+@media (max-width: 520px) {
+  .lockup { gap: 0.75rem; }
+  .wordmark-sub { display: none; }
+  .partner-logo { height: 2rem; padding-left: 0.75rem; }
+}
 
 .nav { display: flex; align-items: center; gap: 2rem; }
 .nav ul { display: flex; gap: 1.75rem; }
@@ -310,6 +318,7 @@ q { quotes: "\201C" "\201D"; }
 @media (min-width: 860px) { .footer-top { grid-template-columns: 1.4fr 1fr; } }
 .footer-mark { font: 900 clamp(4.5rem, 12vw, 8rem)/0.85 var(--display); letter-spacing: 0; color: var(--paper); margin-bottom: 1.5rem; }
 .footer-top p { line-height: 1.7; }
+.footer-logo { height: 3rem; width: auto; margin-bottom: 1.5rem; }
 .footer-links { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem 2rem; align-content: end; }
 .footer-legal { padding-top: 2rem; font-size: 0.75rem; line-height: 1.65; color: rgb(245 240 232 / 0.5); }
 .footer-legal p { max-width: 62rem; margin-bottom: 0.75rem; }
