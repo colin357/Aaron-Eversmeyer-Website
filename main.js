@@ -106,6 +106,23 @@
     });
   }
 
+  /* ---------- Google reviews badge ----------
+     Slides in shortly after load; dismissal is remembered for this browser. */
+  const badge = document.querySelector("[data-g-badge]");
+  if (badge) {
+    let dismissed = false;
+    try { dismissed = localStorage.getItem("gBadgeDismissed") === "1"; } catch (_) {}
+    if (!dismissed) {
+      badge.hidden = false;
+      setTimeout(() => badge.classList.add("is-in"), 1200);
+      badge.querySelector("[data-g-close]").addEventListener("click", () => {
+        badge.classList.remove("is-in");
+        setTimeout(() => { badge.hidden = true; }, 300);
+        try { localStorage.setItem("gBadgeDismissed", "1"); } catch (_) {}
+      });
+    }
+  }
+
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = new Date().getFullYear();
 })();
